@@ -1,29 +1,42 @@
 <div align="center">
 
-# Ciallo~ I'm Raptor 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/raptor-profile/hero-dark.svg"><img src="./assets/raptor-profile/hero-light.svg" width="100%" alt="Ciallo! I'm Raptor · Yukino Personal Workshop"></picture>
 
-*让音乐、铁路、网页与日常小工具更有趣。*  
-*Making music, rail travel, the web, and everyday tools a little more delightful.*  
-*音楽、鉄道、Web、そして日常の小さなツールを、もっと楽しく。*
+让音乐、铁路和日常小工具更有趣。  
+<sub>Little tools for the web, rail, and music · Web・鉄道・音楽の小さなツール</sub>
 
-[个人站 · Website · 個人サイト](https://www.yukino.bond) · [余票提醒 · Rail Watch · 空席通知](https://cr.yukino.bond)
-
-[![GitHub followers](https://img.shields.io/github/followers/Le672?label=Followers&style=flat-square&color=8b5cf6)](https://github.com/Le672?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=Le672&style=flat-square&color=8b5cf6)](https://github.com/Le672)
+[个人站 · Website](https://yukino.bond)　·　[铁路工具 · Rail Watch](https://cr.yukino.bond)　·　[服务状态 · Status](https://status.yukino.bond)
 
 </div>
 
-## 🌙 关于我 / About me / 自己紹介
+## 01 / 关于我 · About
 
-- 🎧 折腾音乐、铁路出行与 Web，把想法做成能用的小工具。
-- 🎧 Building useful little tools for music, rail travel, and the web.
-- 🎧 音楽、鉄道の旅、Web のアイデアを、便利な小さなツールにしています。
-- 🛠️ 使用 **TypeScript / React**、**Kotlin**、**JavaScript** 与 **Python**，也在探索桌面与手机应用。
-- 🛠️ Working with **TypeScript / React**, **Kotlin**, **JavaScript**, and **Python**, across desktop and mobile apps.
-- 🛠️ **TypeScript / React**、**Kotlin**、**JavaScript**、**Python** を使い、デスクトップ・モバイルアプリにも取り組んでいます。
-- ✨ 实用优先，也要有一点个性。 / Practical first, delightful always. / 実用性を大切にしながら、少しの個性も。
+我是 Raptor。喜欢把自己常用的东西做成小工具：查车、找歌词，或者把散落的笔记和网页放进同一个站点。
 
-## ✨ 近期动态 / Latest updates / 最近の更新
+**常用技术 / Toolbox**  
+`TypeScript` · `React` · `JavaScript` · `Kotlin` · `Python` · `Electron` · `Capacitor` · `Cloudflare`
+
+## 02 / 精选项目 · Selected work
+
+<div align="center">
+
+<a href="https://github.com/Le672/yukino-rail-watch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/raptor-profile/rail-dark.svg"><img src="./assets/raptor-profile/rail-light.svg" width="48%" alt="Yukino Rail Watch：12306 余票、车次查询和中转规划"></picture></a>&nbsp;<a href="https://github.com/Le672/raptor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/raptor-profile/web-dark.svg"><img src="./assets/raptor-profile/web-light.svg" width="48%" alt="YUKINO.BOND：个人数字花园和在线小工具"></picture></a>
+
+<a href="https://github.com/Le672/SPW-MultiLyrics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/raptor-profile/lyrics-dark.svg"><img src="./assets/raptor-profile/lyrics-light.svg" width="48%" alt="SPW MultiLyrics：Salt Player for Windows 多平台歌词插件"></picture></a>&nbsp;<a href="https://github.com/Le672/webmail"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/raptor-profile/mail-dark.svg"><img src="./assets/raptor-profile/mail-light.svg" width="48%" alt="Yukino Mail：基于 Cloudflare 的邮件服务"></picture></a>
+
+</div>
+
+- **[Yukino Rail Watch](https://github.com/Le672/yukino-rail-watch)**：12306 余票查询与提醒、车次信息和中转规划。[在线使用](https://cr.yukino.bond) · [Windows 下载](https://github.com/Le672/yukino-rail-watch/releases)
+- **[YUKINO.BOND](https://github.com/Le672/raptor)**：我的数字花园，放博客、笔记和随手做的在线工具。
+- **[SPW MultiLyrics](https://github.com/Le672/SPW-MultiLyrics)**：给 Salt Player for Windows 做的多平台歌词搜索插件。
+- **[Yukino Mail](https://github.com/Le672/webmail)**：基于 Cloudflare 的邮件服务。
+
+## 03 / 最近在做 · Recent work
+
+**2026-12-08 · YUKINO.BOND**：修复导航和友链页面在窄屏上横向溢出的问题；状态页优先显示异常服务。
+
+<details>
+<summary>之前的更新 / Earlier updates / 以前の更新</summary>
 
 **2026-11-01 · YUKINO.BOND**  
 主站新增日文轻小说与 Re:Zero 翻译来源，修复文库目录发现，并让各子站支持可安装应用与跨设备持久登录。  
@@ -45,45 +58,19 @@ Refined train artwork and historical model inference while improving ticket sear
 Reduced mailbox KV writes and made renewal-quota failures degrade more gracefully.  
 メールボックスの KV 書き込みを削減し、更新クォータエラーにも穏やかに対応しました。
 
-## 🚀 精选项目 / Selected projects / 主なプロジェクト
+</details>
 
-### 🚆 [Yukino Rail Watch](https://github.com/Le672/yukino-rail-watch)
-12306 余票查询与提醒，支持车次 / 区间查询、车型插图、下一停靠站、地图与 GPS 定位测速；覆盖网页、Windows 与手机预览。  
-12306 ticket availability and alerts with route search, train illustrations, next-stop info, maps, and GPS speed; available on web, Windows, and mobile previews.  
-12306 の空席検索・通知ツール。Web、Windows、モバイルプレビューに対応。
+<details>
+<summary>English / 日本語</summary>
 
-[在线使用 · Open app · Web 版](https://cr.yukino.bond) · [下载 · Downloads · ダウンロード](https://github.com/Le672/yukino-rail-watch/releases)
+**English** · I'm Raptor. I build small tools for rail travel, music, and the web. Yukino is my home for notes and experiments; Rail Watch is for checking trains, planning transfers and setting ticket alerts.
 
-### 🌸 [YUKINO.BOND · raptor](https://github.com/Le672/raptor)
-个人数字花园：博客、笔记、全站搜索、工具入口、邮箱账号登录与设备清单管理；现已支持可安装的跨设备体验。  
-A personal digital garden with notes, search, tools, mailbox sign-in, equipment management, and installable cross-device experiences.  
-ブログ、ノート、検索、ツール、メールログイン、機材管理をまとめたデジタルガーデン。
+**日本語** · Raptor です。鉄道・音楽・Web の小さなツールを作っています。Yukino はノートや実験をまとめた個人サイトで、Rail Watch では列車の検索、乗り換え計画、空席通知ができます。
 
-[访问 · Visit · サイトへ](https://yukino.bond)
+</details>
 
-### 🎵 [SPW MultiLyrics](https://github.com/Le672/SPW-MultiLyrics)
-Salt Player for Windows 多平台歌词搜索插件，覆盖 Apple Music、网易云、QQ 音乐、酷狗、酷我与 Spotify。  
-A multi-source lyrics plugin for Salt Player for Windows.  
-Salt Player for Windows 向けのマルチソース歌詞検索プラグイン。
+## 04 / GitHub 动态 · Activity
 
-### ✉️ [webmail](https://github.com/Le672/webmail)
-基于 Cloudflare 的邮件服务，持续优化主题、KV 写入与续期容错。  
-A Cloudflare-based email service with an aligned theme, leaner KV usage, and resilient renewal handling.  
-Cloudflare を活用したメールサービス。
+[贡献记录](https://github.com/Le672?tab=overview#contributions-calendar)　·　[全部仓库](https://github.com/Le672?tab=repositories)
 
-## 🧰 技术栈 / Toolbox / 技術スタック
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-## 📊 GitHub 概览 / GitHub at a glance / GitHub の概要
-
-<div align="center">
-
-![Raptor's GitHub stats](https://github-readme-stats.vercel.app/api?username=Le672&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=C4B5FD&text_color=CBD5E1)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Le672&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1)
-
-Thanks for stopping by — feel free to explore, star, or say hi! ✨  
-訪問ありがとう。気軽に見ていって、スターや声かけもどうぞ！
-
-</div>
+<sub>Layout inspired by <a href="https://github.com/Nai64">Nai64</a>. Artwork made for Raptor.</sub>
