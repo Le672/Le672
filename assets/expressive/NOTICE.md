@@ -1,0 +1,1 @@
+Generated with Expressive Profile by metawka (MIT). Material Symbols by Google (Apache 2.0). Simple Icons icon data (CC0 1.0); brand marks belong to their owners. Embedded Google Sans Flex is under the SIL Open Font License.

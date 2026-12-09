@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "login": "Le672",
+  "seed": "#8265DB",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
+  "hero": {
+    "greeting": "Ciallo~ I’m",
+    "name": "Raptor",
+    "subtitle": "I build tools for rail, music and the web.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "favorite",
+        "label": "Rail"
+      },
+      {
+        "icon": "music_note",
+        "label": "Music"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "favorite",
+        "label": "Rail tools"
+      },
+      {
+        "icon": "music_note",
+        "label": "Music utilities"
+      },
+      {
+        "icon": "language",
+        "label": "Web & desktop"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Web",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "code",
+            "label": "Cloudflare"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "yukino-rail-watch",
+      "raptor",
+      "SPW-MultiLyrics",
+      "codex-quota-viewer",
+      "yukino-core",
+      "webmail"
+    ],
+    "overrides": {
+      "yukino-rail-watch": {
+        "text": "12306 ticket alerts, station boards and transfers.",
+        "icon": "favorite",
+        "shape": "cookie12"
+      },
+      "raptor": {
+        "text": "YUKINO.BOND: a digital garden, notes and tools.",
+        "icon": "language",
+        "shape": "flower"
+      },
+      "SPW-MultiLyrics": {
+        "text": "Synced lyrics for Salt Player for Windows.",
+        "icon": "music_note",
+        "shape": "clover"
+      },
+      "codex-quota-viewer": {
+        "text": "Windows overlay for Codex limits and token usage.",
+        "icon": "monitoring",
+        "shape": "sunny"
+      },
+      "yukino-core": {
+        "text": "Extensible QQ bot core with OneBot and a web console.",
+        "icon": "code",
+        "shape": "gem"
+      },
+      "webmail": {
+        "text": "Cloudflare-powered email and attachments.",
+        "icon": "mail",
+        "shape": "soft"
+      }
+    },
+    "empty": "",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity · 2026-12-09",
+    "stars": "Stars earned",
+    "contributions": "Visible contributions · past year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Latest 3 calendar weeks",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest in past year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "language",
+        "url": "https://yukino.bond"
+      },
+      {
+        "icon": "favorite",
+        "url": "https://cr.yukino.bond"
+      },
+      {
+        "icon": "monitoring",
+        "url": "https://status.yukino.bond"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/Le672?tab=repositories"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://yukino.bond",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
