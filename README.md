@@ -2,21 +2,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/raptor-profile/hero-dark.svg"><img src="./assets/raptor-profile/hero-light.svg" width="100%" alt="Ciallo! I'm Raptor · Yukino Personal Workshop"></picture>
 
-让音乐、铁路和日常小工具更有趣。  
-<sub>Little tools for the web, rail, and music · Web・鉄道・音楽の小さなツール</sub>
+**为铁路、音乐和日常做点小工具。**  
+<sub>Web・鉄道・音楽の小さなツール</sub>
 
 [个人站 · Website](https://yukino.bond)　·　[铁路工具 · Rail Watch](https://cr.yukino.bond)　·　[服务状态 · Status](https://status.yukino.bond)
 
 </div>
 
-## 01 / 关于我 · About
+## 01 · 关于我 / About
 
 我是 Raptor。我做自己用得上的工具：查余票和中转、给本地音乐找歌词、把 Codex 额度放到 Windows 桌面上，也在做可扩展的 QQ 机器人。YUKINO.BOND 是我放这些项目、笔记和实验的地方。
 
-**常用技术 / Toolbox**  
-`TypeScript` · `React` · `Node.js` · `Kotlin` · `Python` · `Electron` · `Cloudflare`
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/raptor-profile/toolbox-dark.svg"><img src="./assets/raptor-profile/toolbox-light.svg" width="100%" alt="技术栈：TypeScript、React、Node.js、Kotlin、Python、Electron、Cloudflare"></picture>
 
-## 02 / 精选项目 · Selected work
+## 02 · 精选项目 / Selected work
 
 <div align="center">
 
@@ -40,7 +39,7 @@
 | [Yukino Core](https://github.com/Le672/yukino-core) | 带 Web 控制台、多模型和独立插件的 QQ 机器人内核，经 OneBot 11 接入。 |
 | [YukinoBridge](https://github.com/Le672/yukinobridge) | QQ 多账号 OneBot 11 运行时，带插件 SDK 和管理控制台；原生 QQ 接入仍属实验功能。 |
 
-## 03 / 最近在做 · Recent work
+## 03 · 最近在做 / Recent work
 
 - **Yukino Rail Watch**：中转页可把已核实的市内接驳票价计入总价。没有可靠来源的区间保留「待核实」，不拿估价当官方票价。[打开中转页](https://cr.yukino.bond/transfer)
 - **Yukino Core**：当前源码加入图片动效、GitHub 链接预览等插件；这些源码功能与 [0.8.0 的已发布便携包](https://github.com/Le672/yukino-core/releases/tag/v0.8.0) 区分。
@@ -80,7 +79,7 @@ Reduced mailbox KV writes and made renewal-quota failures degrade more gracefull
 
 </details>
 
-## 04 / GitHub 动态 · Activity
+## 04 · GitHub 动态 / Activity
 
 [贡献记录](https://github.com/Le672?tab=overview#contributions-calendar)　·　[全部仓库](https://github.com/Le672?tab=repositories)
 

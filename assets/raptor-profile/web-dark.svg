@@ -1,3 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="136" viewBox="0 0 380 136">
-<rect x="1" y="1" width="378" height="134" rx="21" fill="#241b36" stroke="#574274"/><circle cx="325" cy="88" r="40" fill="#ab81fa" opacity=".16"/><g fill="none" stroke="#d8bfff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="298" y="62" width="54" height="51" rx="11"/><path d="M298 76h54m-34 12-6 6 6 6m14-12 6 6-6 6"/></g><g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="21" y="34" fill="#d8bfff" font-size="11" font-weight="700" letter-spacing="2">WEB</text><text x="20" y="77" fill="#f3ebff" font-size="24" font-weight="750">YUKINO.BOND</text><text x="21" y="104" fill="#c3b6df" font-size="14">Notes · tools · personal site</text><text x="343" y="36" fill="#d8bfff" font-size="18">↗</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="144" viewBox="0 0 410 144">
+
+<defs><linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#211a31"/><stop offset="1" stop-color="#261a43"/></linearGradient></defs>
+<rect x=".5" y=".5" width="409" height="143" rx="20" fill="url(#panel)" stroke="#51466e"/>
+<path d="M21 49v43" stroke="#81def2" stroke-linecap="round" stroke-width="3"/>
+<path d="M32 116h347" stroke="#51466e"/><circle cx="32" cy="116" r="3" fill="#81def2"/><circle cx="379" cy="116" r="3" fill="#81def2"/>
+<g font-family="system-ui, -apple-system, sans-serif"><text x="33" y="73" fill="#faf3ff" font-weight="800" font-size="26">YUKINO.BOND</text><text x="33" y="96" fill="#c3b7dc" font-size="15">A digital garden &amp; toolkit</text></g>
+<text x="33" y="35" fill="#81def2" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing=".9">02  /  WEB</text>
+<rect x="327" y="43" width="55" height="55" rx="16" fill="#81def2" fill-opacity=".13"/>
+<g transform="translate(334 49)" stroke="#81def2" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x='4' y='7' width='34' height='28' rx='6'/><path d='M4 16h34m-21 6-5 4 5 4m9-8 5 4-5 4'/></g>
+<path d="M369 32l9-9m-7 0h7v7" fill="none" stroke="#81def2" stroke-width="1.6" stroke-linecap="round"/>
 </svg>

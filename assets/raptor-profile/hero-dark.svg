@@ -1,8 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="236" viewBox="0 0 800 236">
-<defs><linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#191427"/><stop offset="1" stop-color="#2b1e45"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#574274"/></pattern></defs>
-<rect x="1" y="1" width="798" height="234" rx="30" fill="url(#paper)" stroke="#574274"/><rect x="1" y="1" width="798" height="234" rx="30" fill="url(#dots)" opacity=".52"/>
-<path d="M512 236c27-55 94-68 191-89 58-12 85-39 97-63v122a30 30 0 0 1-30 30Z" fill="#ab81fa" opacity=".24"/>
-<path d="M546 217c62-70 157-48 228-92M534 202c57-64 154-51 231-93" fill="none" stroke="#574274" stroke-width="2"/>
-<g transform="translate(665 111)"><circle r="54" fill="#241b36" stroke="#574274"/><circle r="42" fill="none" stroke="#ab81fa" stroke-dasharray="2 6"/><path d="M14-29A32 32 0 1 0 29 16 26 26 0 0 1 14-29Z" fill="#d8bfff"/><path d="M20-21v17m-8-8h16M36 1v10m-5-5h10" stroke="#d8bfff" stroke-width="2" stroke-linecap="round"/></g>
-<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="43" y="51" fill="#d8bfff" font-size="15" font-weight="700" letter-spacing="2">YUKINO / PERSONAL WORKSHOP</text><text x="39" y="128" fill="#f3ebff" font-size="61" font-weight="800">Ciallo~ I'm Raptor</text><text x="44" y="163" fill="#c3b6df" font-size="21">Building little things for the web, rail &amp; music.</text><text x="44" y="202" fill="#d8bfff" font-size="15" letter-spacing="1.5">@Le672</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="304" viewBox="0 0 840 304">
+
+<defs>
+ <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#13101f"/><stop offset="1" stop-color="#261a43"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#6d4ca1" stop-opacity=".7"/><stop offset="1" stop-color="#6d4ca1" stop-opacity="0"/></radialGradient>
+ <clipPath id="page"><rect width="840" height="304" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#page)">
+ <rect width="840" height="304" fill="url(#paper)"/>
+ <circle cx="698" cy="111" r="128" fill="url(#halo)"/>
+ <circle cx="698" cy="106" r="52" fill="#ddc9fd"/><circle cx="698" cy="106" r="64" stroke="#51466e" fill="none" stroke-dasharray="2 6"/>
+ <g fill="#d5b6ff" opacity=".7"><circle cx="526" cy="80" r="2"/><circle cx="556" cy="46" r="2"/><circle cx="582" cy="77" r="1"/><circle cx="622" cy="110" r="2"/><circle cx="644" cy="40" r="1"/><circle cx="761" cy="59" r="2"/><circle cx="787" cy="98" r="1"/><circle cx="718" cy="40" r="1"/><circle cx="773" cy="133" r="2"/><circle cx="565" cy="130" r="1"/><circle cx="597" cy="56" r="2"/><circle cx="806" cy="36" r="1"/><circle cx="719" cy="112" r="1"/><circle cx="675" cy="89" r="7" fill="#b590e4"/><circle cx="710" cy="124" r="12" fill="#b590e4"/><path d="M747 89l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+ <path d="M480 249 555 208 599 220 683 165 722 185 775 137 840 178V304H480Z" fill="#35284e"/>
+ <path d="M463 277 574 235 618 251 690 211 730 235 791 184 840 205V304H463Z" fill="#463364"/>
+ <path d="M854 188c-54 13-97 24-128 47s-52 48-131 69m267-103c-56 13-88 24-118 47-31 24-42 42-107 56" fill="none" stroke="#faf3ff" stroke-opacity=".48" stroke-width="2"/>
+ <path d="M753 220l13 10m-28-2 17 13m-34-2 18 13m-34-2 18 15m-37-4 18 15m-37-6 16 17m-39-10 15 18" fill="none" stroke="#d5b6ff" stroke-opacity=".58" stroke-width="2"/>
+ <g transform="translate(681 223) rotate(-21)" stroke="#51466e" stroke-width="1.5">
+  <rect width="108" height="24" rx="11" fill="#faf3ff"/><path d="M15 7h13v8H15zm18 0h13v8H33zm18 0h13v8H51zm18 0h13v8H69z" fill="#6d4ca1" stroke="none"/><path d="m88 7 11 1 5 6H88z" fill="#9867ec" stroke="none"/><circle cx="102" cy="17" r="2" fill="#211a31" stroke="none"/>
+ </g>
+ <path d="M43 220h355" stroke="#51466e"/><circle cx="45" cy="220" r="4" fill="#d5b6ff"/><circle cx="397" cy="220" r="4" fill="#d5b6ff"/>
+ <g fill="#faf3ff" font-family="system-ui, -apple-system, sans-serif"><text x="42" y="144" font-weight="800" font-size="62">Ciallo~ I’m Raptor</text><text x="47" y="181" font-size="20" fill="#c3b7dc">Little tools for rail, music &amp; the web.</text></g>
+ <g fill="#d5b6ff" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="2"><text x="46" y="69">YUKINO WORKSHOP / 001</text><text x="46" y="248">WEB   /   RAIL   /   AUDIO</text></g>
+</g>
+<rect x=".5" y=".5" width="839" height="303" rx="25.5" fill="none" stroke="#51466e"/>
 </svg>
