@@ -8,11 +8,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/stack-dark.svg"><img src="assets/expressive/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Le672/yukino-rail-watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-yukino-rail-watch-dark.svg"><img src="assets/expressive/project-yukino-rail-watch-light.svg" width="49%" alt="yukino-rail-watch"></picture></a>&nbsp;<a href="https://github.com/Le672/raptor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-raptor-dark.svg"><img src="assets/expressive/project-raptor-light.svg" width="49%" alt="raptor"></picture></a>
+<a href="https://github.com/Le672/raptor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-raptor-dark.svg"><img src="assets/expressive/project-raptor-light.svg" width="49%" alt="raptor"></picture></a>&nbsp;<a href="https://github.com/Le672/yukino-rail-watch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-yukino-rail-watch-dark.svg"><img src="assets/expressive/project-yukino-rail-watch-light.svg" width="49%" alt="yukino-rail-watch"></picture></a>
 
-<a href="https://github.com/Le672/SPW-MultiLyrics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-spw-multilyrics-dark.svg"><img src="assets/expressive/project-spw-multilyrics-light.svg" width="49%" alt="SPW-MultiLyrics"></picture></a>&nbsp;<a href="https://github.com/Le672/codex-quota-viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-codex-quota-viewer-dark.svg"><img src="assets/expressive/project-codex-quota-viewer-light.svg" width="49%" alt="codex-quota-viewer"></picture></a>
+<a href="https://github.com/Le672/yukino-core"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-yukino-core-dark.svg"><img src="assets/expressive/project-yukino-core-light.svg" width="49%" alt="yukino-core"></picture></a>&nbsp;<a href="https://github.com/Le672/SPW-MultiLyrics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-spw-multilyrics-dark.svg"><img src="assets/expressive/project-spw-multilyrics-light.svg" width="49%" alt="SPW-MultiLyrics"></picture></a>
 
-<a href="https://github.com/Le672/yukino-core"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-yukino-core-dark.svg"><img src="assets/expressive/project-yukino-core-light.svg" width="49%" alt="yukino-core"></picture></a>&nbsp;<a href="https://github.com/Le672/webmail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-webmail-dark.svg"><img src="assets/expressive/project-webmail-light.svg" width="49%" alt="webmail"></picture></a>
+<a href="https://github.com/Le672/codex-quota-viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-codex-quota-viewer-dark.svg"><img src="assets/expressive/project-codex-quota-viewer-light.svg" width="49%" alt="codex-quota-viewer"></picture></a>&nbsp;<a href="https://github.com/Le672/webmail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-webmail-dark.svg"><img src="assets/expressive/project-webmail-light.svg" width="49%" alt="webmail"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/stats-dark.svg"><img src="assets/expressive/stats-light.svg" width="100%" alt="GitHub activity · 2026-12-09"></picture>
 
@@ -26,8 +26,9 @@
 
 我是 Raptor。我做自己用得上的工具：查余票和中转、给本地音乐找歌词、把 Codex 额度放到 Windows 桌面上，也在做可扩展的 QQ 机器人。YUKINO.BOND 是我放这些项目、笔记和实验的地方。
 
-- **[Yukino Rail Watch](https://github.com/Le672/yukino-rail-watch)**：查 12306 余票、车站到发大屏和多程中转。网页支持通知，Windows 便携版可留在托盘提醒。[查票](https://cr.yukino.bond/ticket) · [查中转](https://cr.yukino.bond/transfer) · [Windows 下载](https://github.com/Le672/yukino-rail-watch/releases/latest)
 - **[YUKINO.BOND](https://github.com/Le672/raptor)**：个人数字花园，集中放博客、笔记、全站搜索和在线工具。[访问网站](https://yukino.bond) · [服务状态](https://status.yukino.bond)
+- **[Yukino Rail Watch](https://github.com/Le672/yukino-rail-watch)**：查 12306 余票、车站到发大屏和多程中转。网页支持通知，Windows 便携版可留在托盘提醒。[查票](https://cr.yukino.bond/ticket) · [查中转](https://cr.yukino.bond/transfer) · [Windows 下载](https://github.com/Le672/yukino-rail-watch/releases/latest)
+- **[Yukino Core](https://github.com/Le672/yukino-core)**：带 Web 控制台、多模型和独立插件的 QQ 机器人内核，经 OneBot 11 接入。
 - **[SPW MultiLyrics](https://github.com/Le672/SPW-MultiLyrics)**：Salt Player for Windows 插件，播放本地音乐时从多个来源匹配歌词，支持逐字、翻译和罗马音（视来源而定）。
 - **[Yukino Mail](https://github.com/Le672/webmail)**：基于 Cloudflare 的网页邮箱，支持邮件和附件收发。
 
@@ -37,7 +38,6 @@
 | --- | --- |
 | [Codex Quota Viewer](https://github.com/Le672/codex-quota-viewer) | Windows 桌面悬浮工具：查看 5 小时和每周额度、重置倒计时、Token 与缓存明细。 |
 | [DNS Switcher](https://github.com/Le672/dns-switcher) | Windows 工具：比较 DNS 查询耗时、按网卡切换 IPv4 DNS，或恢复自动获取。 |
-| [Yukino Core](https://github.com/Le672/yukino-core) | 带 Web 控制台、多模型和独立插件的 QQ 机器人内核，经 OneBot 11 接入。 |
 | [YukinoBridge](https://github.com/Le672/yukinobridge) | QQ 多账号 OneBot 11 运行时，带插件 SDK 和管理控制台；原生 QQ 接入仍属实验功能。 |
 
 ### 最近在做 · Recent work

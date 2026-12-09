@@ -100,11 +100,11 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "yukino-rail-watch",
       "raptor",
+      "yukino-rail-watch",
+      "yukino-core",
       "SPW-MultiLyrics",
       "codex-quota-viewer",
-      "yukino-core",
       "webmail"
     ],
     "overrides": {
