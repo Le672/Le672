@@ -11,10 +11,10 @@
 
 ## 01 / 关于我 · About
 
-我是 Raptor。喜欢把自己常用的东西做成小工具：查车、找歌词，或者把散落的笔记和网页放进同一个站点。
+我是 Raptor。我做自己用得上的工具：查余票和中转、给本地音乐找歌词、把 Codex 额度放到 Windows 桌面上，也在做可扩展的 QQ 机器人。YUKINO.BOND 是我放这些项目、笔记和实验的地方。
 
 **常用技术 / Toolbox**  
-`TypeScript` · `React` · `JavaScript` · `Kotlin` · `Python` · `Electron` · `Capacitor` · `Cloudflare`
+`TypeScript` · `React` · `Node.js` · `Kotlin` · `Python` · `Electron` · `Cloudflare`
 
 ## 02 / 精选项目 · Selected work
 
@@ -26,14 +26,25 @@
 
 </div>
 
-- **[Yukino Rail Watch](https://github.com/Le672/yukino-rail-watch)**：12306 余票查询与提醒、车次信息和中转规划。[在线使用](https://cr.yukino.bond) · [Windows 下载](https://github.com/Le672/yukino-rail-watch/releases)
-- **[YUKINO.BOND](https://github.com/Le672/raptor)**：我的数字花园，放博客、笔记和随手做的在线工具。
-- **[SPW MultiLyrics](https://github.com/Le672/SPW-MultiLyrics)**：给 Salt Player for Windows 做的多平台歌词搜索插件。
-- **[Yukino Mail](https://github.com/Le672/webmail)**：基于 Cloudflare 的邮件服务。
+- **[Yukino Rail Watch](https://github.com/Le672/yukino-rail-watch)**：查 12306 余票、车站到发大屏和多程中转。网页支持通知，Windows 便携版可留在托盘提醒。[查票](https://cr.yukino.bond/ticket) · [查中转](https://cr.yukino.bond/transfer) · [Windows 下载](https://github.com/Le672/yukino-rail-watch/releases/latest)
+- **[YUKINO.BOND](https://github.com/Le672/raptor)**：个人数字花园，集中放博客、笔记、全站搜索和在线工具。[访问网站](https://yukino.bond) · [服务状态](https://status.yukino.bond)
+- **[SPW MultiLyrics](https://github.com/Le672/SPW-MultiLyrics)**：Salt Player for Windows 插件，播放本地音乐时从多个来源匹配歌词，支持逐字、翻译和罗马音（视来源而定）。
+- **[Yukino Mail](https://github.com/Le672/webmail)**：基于 Cloudflare 的网页邮箱，支持邮件和附件收发。
+
+### 其他工具 · More projects
+
+| 项目 | 用来做什么 |
+| --- | --- |
+| [Codex Quota Viewer](https://github.com/Le672/codex-quota-viewer) | Windows 桌面悬浮工具：查看 5 小时和每周额度、重置倒计时、Token 与缓存明细。 |
+| [DNS Switcher](https://github.com/Le672/dns-switcher) | Windows 工具：比较 DNS 查询耗时、按网卡切换 IPv4 DNS，或恢复自动获取。 |
+| [Yukino Core](https://github.com/Le672/yukino-core) | 带 Web 控制台、多模型和独立插件的 QQ 机器人内核，经 OneBot 11 接入。 |
+| [YukinoBridge](https://github.com/Le672/yukinobridge) | QQ 多账号 OneBot 11 运行时，带插件 SDK 和管理控制台；原生 QQ 接入仍属实验功能。 |
 
 ## 03 / 最近在做 · Recent work
 
-**2026-12-08 · YUKINO.BOND**：修复导航和友链页面在窄屏上横向溢出的问题；状态页优先显示异常服务。
+- **Yukino Rail Watch**：中转页可把已核实的市内接驳票价计入总价。没有可靠来源的区间保留「待核实」，不拿估价当官方票价。[打开中转页](https://cr.yukino.bond/transfer)
+- **Yukino Core**：当前源码加入图片动效、GitHub 链接预览等插件；这些源码功能与 [0.8.0 的已发布便携包](https://github.com/Le672/yukino-core/releases/tag/v0.8.0) 区分。
+- **2026-12-08 · YUKINO.BOND**：修复导航和友链页面在窄屏上的横向溢出；[状态页](https://status.yukino.bond) 现在优先显示异常服务。
 
 <details>
 <summary>之前的更新 / Earlier updates / 以前の更新</summary>
@@ -63,9 +74,9 @@ Reduced mailbox KV writes and made renewal-quota failures degrade more gracefull
 <details>
 <summary>English / 日本語</summary>
 
-**English** · I'm Raptor. I build small tools for rail travel, music, and the web. Yukino is my home for notes and experiments; Rail Watch is for checking trains, planning transfers and setting ticket alerts.
+**English** · I'm Raptor. I build small tools for rail travel, music, and the web. Yukino is my home for notes and experiments. Rail Watch helps plan train trips, MultiLyrics finds lyrics for local music, and Codex Quota Viewer puts usage on the Windows desktop.
 
-**日本語** · Raptor です。鉄道・音楽・Web の小さなツールを作っています。Yukino はノートや実験をまとめた個人サイトで、Rail Watch では列車の検索、乗り換え計画、空席通知ができます。
+**日本語** · Raptor です。鉄道・音楽・Web の小さなツールを作っています。Yukino はノートや実験をまとめた個人サイトです。Rail Watch では列車や乗り換えを調べられ、MultiLyrics ではローカル音楽の歌詞を検索できます。
 
 </details>
 
