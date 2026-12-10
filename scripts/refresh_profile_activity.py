@@ -169,7 +169,7 @@ def render(today, days, stats, languages):
     for theme in PALETTES:
         stats_path = ASSETS / f"stats-{theme}.svg"
         streak_path = ASSETS / f"streak-{theme}.svg"
-        activity = svg_text(stats_path.read_text(encoding="utf-8").rstrip(), "82.0", "54.0", f"GitHub activity · {today}")
+        activity = re.sub(r"GitHub activity · \d{4}-\d{2}-\d{2}", f"GitHub activity · {today}", stats_path.read_text(encoding="utf-8").rstrip())
         for (x, y), value in zip([("90.0", "132.0"), ("286.0", "132.0"), ("90.0", "238.0"), ("286.0", "238.0")], stats, strict=True):
             activity = svg_text(activity, x, y, f"{value:,}", numeric=True)
         activity, matches = re.subn(r'(?=<(?:g|rect) class="pop" style="animation-delay:0\.200s")(?:(?!<text[^>]*>Languages across my repositories</text>).)*?(?=<text[^>]*>Languages across my repositories</text>)', lambda _:calendar_svg(days, today, theme), activity, count=1)
