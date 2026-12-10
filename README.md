@@ -16,7 +16,7 @@
 
 <a href="https://github.com/Le672/codex-quota-viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-codex-quota-viewer-dark.svg"><img src="assets/expressive/project-codex-quota-viewer-light.svg" width="49%" alt="codex-quota-viewer"></picture></a>&nbsp;<a href="https://github.com/Le672/webmail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/project-webmail-dark.svg"><img src="assets/expressive/project-webmail-light.svg" width="49%" alt="webmail"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/stats-dark.svg"><img src="assets/expressive/stats-light.svg" width="100%" alt="GitHub activity · 2026-12-09"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/stats-dark.svg"><img src="assets/expressive/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/streak-dark.svg"><img src="assets/expressive/streak-light.svg" width="100%" alt="Streak"></picture>
 

@@ -1,0 +1,40 @@
+name: Refresh GitHub profile activity
+on:
+  schedule:
+    - cron: '17 0 * * *' # 08:17 Beijing time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+      - 'scripts/refresh_profile_activity.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Generate validated SVGs from public GitHub data
+        run: python3 scripts/refresh_profile_activity.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish SVGs only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/expressive/{stats,streak}-{light,dark}.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh profile activity and streak cards'
+            git push origin HEAD:refs/heads/main
+          fi
