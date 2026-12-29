@@ -20,7 +20,7 @@
 
 <details>
 <summary>Project notes</summary>
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q1V22DCL07)
+
 
 - **[YUKINO.BOND](https://github.com/Le672/raptor)**: My digital garden for notes, writing, site-wide search, and small web tools. [Visit the site](https://yukino.bond) · [Service status](https://status.yukino.bond)
 - **[Yukino Rail Watch](https://github.com/Le672/yukino-rail-watch)**: 12306 ticket availability, station boards, and multi-leg route planning, with browser notifications and a portable Windows tray app. [Ticket search](https://cr.yukino.bond/ticket) · [Transfer planner](https://cr.yukino.bond/transfer) · [Windows download](https://github.com/Le672/yukino-rail-watch/releases/latest)
